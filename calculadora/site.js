@@ -1,0 +1,1 @@
+(function(){try{var r=document.documentElement,t=JSON.parse(localStorage.getItem("aismth")||'"auto"'),s=JSON.parse(localStorage.getItem("aismsz")||"1");if(t&&t!=="auto")r.setAttribute("data-theme",t);r.style.setProperty("--tx",s)}catch(e){}})();

@@ -1,0 +1,6 @@
+COMO PUBLICAR (Vercel)
+1) Esta pasta tem: index.html (site da AISM com o botão novo) e a pasta calculadora/.
+2) Carregue TUDO (index.html e a pasta calculadora) no projecto aism-agenciamoz no Vercel
+   (GitHub: substitua os ficheiros e faça commit; ou Vercel: novo deploy arrastando a pasta).
+3) Abra: https://aism-agenciamoz.vercel.app/calculadora/  (com a barra / no fim)
+Importante: se o seu site já tiver outras imagens ou ficheiros, não os apague; copie por cima.
