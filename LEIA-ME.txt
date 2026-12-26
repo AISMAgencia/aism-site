@@ -4,3 +4,4 @@ COMO PUBLICAR (Vercel)
    (GitHub: substitua os ficheiros e faça commit; ou Vercel: novo deploy arrastando a pasta).
 3) Abra: https://aism-agenciamoz.vercel.app/calculadora/  (com a barra / no fim)
 Importante: se o seu site já tiver outras imagens ou ficheiros, não os apague; copie por cima.
+e
